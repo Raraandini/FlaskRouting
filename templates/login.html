@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Login Form</title>
+   <style>
+      body {
+         background: linear-gradient(135deg, #fbcfe8, #f9a8d4);
+         font-family: "Segoe UI", Tahoma, sans-serif;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         height: 100vh;
+         margin: 0;
+      }
+
+      .card {
+         background-color: #ffffff;
+         padding: 30px;
+         border-radius: 18px;
+         width: 320px;
+         box-shadow: 0 15px 30px rgba(236, 72, 153, 0.25);
+         text-align: center;
+      }
+
+      h2 {
+         margin-bottom: 8px;
+         color: #be185d;
+      }
+
+      p {
+         margin-bottom: 22px;
+         color: #9d174d;
+         font-size: 14px;
+      }
+
+      input[type="text"] {
+         width: 100%;
+         padding: 12px;
+         border-radius: 12px;
+         border: 1px solid #f9a8d4;
+         margin-bottom: 20px;
+         font-size: 14px;
+         outline: none;
+      }
+
+      input[type="text"]:focus {
+         border-color: #ec4899;
+         box-shadow: 0 0 0 2px rgba(236, 72, 153, 0.25);
+      }
+
+      input[type="submit"] {
+         width: 100%;
+         padding: 12px;
+         border-radius: 12px;
+         border: none;
+         background-color: #ec4899;
+         color: white;
+         font-weight: bold;
+         font-size: 15px;
+         cursor: pointer;
+         transition: 0.3s;
+      }
+
+      input[type="submit"]:hover {
+         background-color: #db2777;
+      }
+   </style>
+</head>
+
+<body>
+   <div class="card">
+      <h2>Hello 🌸</h2>
+      <p>Please enter your name</p>
+
+      <form action="http://localhost:5000/login" method="post">
+         <input type="text" name="nm" placeholder="Your name" required />
+         <input type="submit" value="Login" />
+      </form>
+   </div>
+</body>
+</html>
